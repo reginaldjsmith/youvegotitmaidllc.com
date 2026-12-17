@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You've Got It Maid LLC | Residential &amp; Commercial Cleaning in Central Wisconsin</title>
+  <meta name="description" content="Independently-owned and established in 2018, You've Got It Maid LLC is Central Wisconsin's trusted, fully insured cleaning company with 20+ years of expertise. Serving Wausau, Weston, Schofield, Rothschild, Mosinee, Edgar &amp; Hatley, WI." />
+  <link rel="canonical" href="https://youvegotitmaidllc.com/" />
+  <meta property="og:title" content="You've Got It Maid LLC | Central Wisconsin's Trusted Cleaning Company" />
+  <meta property="og:description" content="Professional house cleaning, deep-clean, move-in/out, post-construction, and commercial janitorial services across Central Wisconsin. Flexible schedules, fast online estimates, and a 100% satisfaction guarantee." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://youvegotitmaidllc.com/" />
+  <meta property="og:image" content="https://youvegotitmaidllc.com/hero.jpg" />
+  <meta name="theme-color" content="#007cc3" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23eff8fd'/%3E%3Cpath d='M16 6l2.4 6.6L25 15l-6.6 2.4L16 24l-2.4-6.6L7 15l6.6-2.4L16 6z' fill='%23007cc3'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "You've Got It Maid LLC",
+    "url": "https://youvegotitmaidllc.com/",
+    "telephone": "+1-715-297-3004",
+    "email": "julieturzinski@icloud.com",
+    "foundingDate": "2018",
+    "description": "Independently-owned and fully insured cleaning company with 20+ years of expertise serving homes and businesses across Central Wisconsin.",
+    "areaServed": [
+      "Wausau, WI",
+      "Weston, WI",
+      "Schofield, WI",
+      "Rothschild, WI",
+      "Mosinee, WI",
+      "Edgar, WI",
+      "Hatley, WI"
+    ],
+    "serviceType": [
+      "House Cleaning",
+      "Deep Cleaning",
+      "Move-In / Move-Out Cleaning",
+      "Post-Construction Cleaning",
+      "Commercial Janitorial Services"
+    ]
+  }
+  </script>
+
+  <style>
+    /* =====================================================================
+       You've Got It Maid LLC — Design System
+       Clean, airy editorial aesthetic: crisp white surfaces, tight dark
+       slate headings, muted teal eyebrows, and ocean-blue primary actions.
+       ===================================================================== */
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-soft: #f1f5f9;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-soft: #eef2f6;
+      --primary: #007cc3;
+      --primary-hover: #0066a1;
+      --primary-soft: #eff8fd;
+      --primary-ring: rgba(0, 124, 195, 0.16);
+      --eyebrow: #0c7c9e;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 24px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.03), 0 14px 36px -14px rgba(15, 23, 42, 0.08);
+      --max-w: 1180px;
+      --nav-h: 72px;
+      --font: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------------- Navigation ---------------- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.028em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.92rem;
+      line-height: 1;
+      padding: 13px 20px;
+      cursor: pointer;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease, box-shadow 0.16s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 1px 2px rgba(0, 124, 195, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      box-shadow: 0 8px 18px -8px rgba(0, 124, 195, 0.48);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+      border-color: #cbd5e1;
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 0.875rem;
+      border-radius: 9px;
+    }
+
+    .btn-lg {
+      padding: 15px 24px;
+      font-size: 0.95rem;
+      border-radius: 11px;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-bottom: 1px solid var(--border);
+      background: #ffffff;
+      padding: 12px 24px 20px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 0;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .mobile-drawer a:last-of-type {
+      border-bottom: none;
+    }
+
+    /* ---------------- Hero ---------------- */
+    .hero {
+      padding: 60px 0 76px;
+      border-bottom: 1px solid var(--border-soft);
+      background: #ffffff;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr);
+      gap: 54px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--eyebrow);
+      margin-bottom: 18px;
+      letter-spacing: -0.005em;
+    }
+
+    .hero h1 {
+      margin: 0 0 22px;
+      font-size: clamp(2.65rem, 4.9vw, 4.05rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      color: var(--text);
+    }
+
+    .hero-sub {
+      margin: 0 0 30px;
+      font-size: 1.04rem;
+      line-height: 1.66;
+      color: var(--text-secondary);
+      max-width: 515px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .hero-note {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .hero-media {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(145deg, #eff8fd 0%, #f8fafc 45%, #f1f5f9 100%);
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      padding: 40px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at 20% 18%, rgba(186, 230, 253, 0.55), transparent 52%),
+        radial-gradient(circle at 82% 82%, rgba(224, 242, 254, 0.65), transparent 48%),
+        linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      color: var(--text-secondary);
+    }
+
+    .hero-fallback-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .hero-fallback strong {
+      font-size: 1.08rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .hero-fallback p {
+      margin: 0;
+      font-size: 0.9rem;
+      max-width: 280px;
+      color: var(--text-muted);
+    }
+
+    /* ---------------- Editorial Section Shell ---------------- */
+    .section {
+      padding: 72px 0;
+      background: #ffffff;
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .section-tinted {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .step-header {
+      margin-bottom: 32px;
+      max-width: 640px;
+    }
+
+    .step-title {
+      margin: 0 0 6px;
+      font-size: clamp(1.4rem, 2.5vw, 1.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .step-sub {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ---------------- 01. Services Grid ---------------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+    }
+
+    .service-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: var(--shadow-card);
+      transform: translateY(-2px);
+    }
+
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+    }
+
+    .service-card h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .service-meta {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--eyebrow);
+      padding-top: 8px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .service-card-cta {
+      background: var(--primary-soft);
+      border-color: #bae6fd;
+    }
+
+    .service-card-cta:hover {
+      border-color: var(--primary);
+      box-shadow: 0 12px 28px -12px rgba(0, 124, 195, 0.22);
+    }
+
+    .service-card-cta .service-icon {
+      background: #ffffff;
+    }
+
+    .inline-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 4px;
+    }
+
+    .inline-cta:hover {
+      color: var(--primary-hover);
+      text-decoration: underline;
+    }
+
+    /* ---------------- 02. Schedules + About Split ---------------- */
+    .split-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.88fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .schedule-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .schedule-card:hover {
+      border-color: #cbd5e1;
+      background: var(--bg-subtle);
+    }
+
+    .schedule-card.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      box-shadow: 0 0 0 3px var(--primary-ring);
+    }
+
+    .schedule-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .schedule-card strong {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .schedule-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      color: var(--text-secondary);
+    }
+
+    .schedule-card.active .schedule-tag {
+      background: #dbeafe;
+      color: var(--primary-hover);
+    }
+
+    .schedule-card span.desc {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .schedule-note {
+      margin-top: 16px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .schedule-note svg {
+      color: var(--eyebrow);
+      flex-shrink: 0;
+    }
+
+    /* Right summary card echoing screenshot card style */
+    .summary-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .summary-card .card-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--eyebrow);
+      margin-bottom: 6px;
+    }
+
+    .summary-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text);
+    }
+
+    .summary-copy {
+      margin: 0 0 20px;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .fact-list {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .fact-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.9rem;
+    }
+
+    .fact-list li span {
+      color: var(--text-muted);
+    }
+
+    .fact-list li strong {
+      color: var(--text);
+      font-weight: 700;
+      text-align: right;
+    }
+
+    /* ---------------- 03. Service Area ---------------- */
+    .area-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .area-lead h3 {
+      margin: 0 0 10px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text);
+    }
+
+    .area-lead p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .city-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .city-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 15px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .city-pill svg {
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    /* ---------------- 04. Client Reviews ---------------- */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+    }
+
+    .review-quote {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      flex: 1;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .reviews-spotlight {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) auto;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .reviews-spotlight h3 {
+      margin: 0 0 8px;
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .reviews-spotlight p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      max-width: 660px;
+    }
+
+    .reviews-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* ---------------- 05. Contact & Free Quote Form ---------------- */
+    .contact-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .contact-intro h3 {
+      margin: 0 0 10px;
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .contact-intro p {
+      margin: 0 0 24px;
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #ffffff;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .contact-link:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-link small {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .contact-link strong {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .promise-box {
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .promise-box strong {
+      color: var(--text);
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 0.94rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-ring);
+    }
+
+    .field textarea {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .form-helper-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .copy-inline-btn {
+      border: none;
+      background: none;
+      padding: 0;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    .copy-inline-btn:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------------- Footer ---------------- */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 34px 0 42px;
+      background: #ffffff;
+      color: var(--text-muted);
+      font-size: 0.87rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--text);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.24);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 300;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ---------------- Responsive ---------------- */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .split-layout,
+      .area-card,
+      .contact-card,
+      .reviews-spotlight {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links,
+      .nav-actions .btn-desktop {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 36px 0 52px;
+      }
+
+      .section {
+        padding: 54px 0;
+      }
+
+      .services-grid,
+      .schedule-grid,
+      .reviews-grid,
+      .field-row,
+      .form-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .area-card,
+      .contact-card,
+      .reviews-spotlight {
+        padding: 26px;
+      }
+
+      .city-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION
+       ===================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="You've Got It Maid LLC home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+            <path d="M19 3v3M20.5 4.5h-3M5 17v3M6.5 18.5h-3"/>
+          </svg>
+        </span>
+        <span data-bind="businessName">You've Got It Maid LLC</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services Offered</a></li>
+          <li><a href="#schedules">About</a></li>
+          <li><a href="#service-area">Service Area</a></li>
+          <li><a href="#reviews">Client Reviews</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm btn-desktop">Free Quote</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#services">Services Offered</a>
+      <a href="#schedules">About &amp; Schedules</a>
+      <a href="#service-area">Service Area</a>
+      <a href="#reviews">Client Reviews</a>
+      <a href="#contact">Contact Me</a>
+      <a href="#contact" class="btn btn-primary btn-block" style="margin-top: 14px; color: #ffffff; border-bottom: none;">Contact for a Free Quote</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================================================================
+         HERO
+         =================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Central Wisconsin Cleaning &middot; Est. 2018 &middot; Fully Insured</span>
+          <h1>A spotless space,<br />cleaned the way<br />you need it.</h1>
+          <p class="hero-sub">
+            Independently-owned and established in 2018, You've Got It Maid LLC is Central Wisconsin's trusted, fully insured cleaning company with 20+ years of expertise. Serving homes and businesses with flexible weekly, bi-weekly, monthly, or one-time appointments.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Contact for a Free Quote
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <span class="hero-note">Fast online estimates &middot; 100% satisfaction guarantee</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="hero.jpg"
+            alt="Bright, spotless modern living room and kitchen cleaned by You've Got It Maid LLC"
+            onerror="this.style.display='none'; document.getElementById('heroFallback').style.display='flex';"
+          />
+          <div class="hero-fallback" id="heroFallback">
+            <div class="hero-fallback-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5"/>
+                <path d="M5 9.5V20h14V9.5"/>
+                <path d="M9.5 20v-6h5v6"/>
+              </svg>
+            </div>
+            <strong>You've Got It Maid LLC</strong>
+            <p>Serving homes and businesses across Central Wisconsin since 2018.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         01. SERVICES OFFERED
+         =================================================================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="step-header">
+          <h2 class="step-title">01. Services offered</h2>
+          <p class="step-sub">Professional residential and commercial cleaning tailored to your property across Central Wisconsin.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+            </div>
+            <h3>House Cleaning</h3>
+            <p>Consistent, detail-focused residential cleaning that keeps your kitchens, bathrooms, bedrooms, and living areas fresh and welcoming.</p>
+            <span class="service-meta">Weekly &middot; Bi-Weekly &middot; Monthly &middot; One-Time</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+            </div>
+            <h3>Deep-Clean Services</h3>
+            <p>A thorough, top-to-bottom clean built for homes that need extra attention, seasonal resets, or a fresh start before ongoing visits.</p>
+            <span class="service-meta">Residential &amp; First-Time Resets</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M21 3l-7 7"/><path d="M10 14l-7 7"/><path d="M8 21H3v-5"/></svg>
+            </div>
+            <h3>Move-In / Move-Out Cleaning</h3>
+            <p>Complete cleaning for empty homes, rentals, and property transitions so every room is spotless for new keys or final walkthroughs.</p>
+            <span class="service-meta">Empty Homes &amp; Turnovers</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Post-Construction Cleaning</h3>
+            <p>Detailed cleanup after remodeling, renovations, or new builds to remove fine dust, residue, and construction mess before move-in.</p>
+            <span class="service-meta">Remodels &amp; New Builds</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h6"/></svg>
+            </div>
+            <h3>Commercial Janitorial Services</h3>
+            <p>Dependable, fully insured janitorial care for offices and local businesses throughout Central Wisconsin on a schedule that works for you.</p>
+            <span class="service-meta">Offices &amp; Local Businesses</span>
+          </article>
+
+          <article class="service-card service-card-cta">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3>Fast Online Estimates</h3>
+            <p>Not sure which service fits best? Share a few details about your home or workspace and get a quick, no-obligation free quote.</p>
+            <a href="#contact" class="inline-cta">Request your free quote &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02. FLEXIBLE SCHEDULING + ABOUT ME
+         =================================================================== -->
+    <section class="section section-tinted" id="schedules">
+      <div class="container">
+        <div class="split-layout">
+          <div>
+            <div class="step-header">
+              <h2 class="step-title">02. Choose a flexible schedule</h2>
+              <p class="step-sub">Select the appointment rhythm that fits your home or business—it will pre-fill your quote request below.</p>
+            </div>
+
+            <div class="schedule-grid" role="radiogroup" aria-label="Preferred cleaning schedule">
+              <button type="button" class="schedule-card" data-schedule="Weekly" role="radio" aria-checked="false">
+                <div class="schedule-top">
+                  <strong>Weekly</strong>
+                  <span class="schedule-tag">Consistent</span>
+                </div>
+                <span class="desc">Ideal for busy households and commercial spaces needing week-to-week upkeep.</span>
+              </button>
+
+              <button type="button" class="schedule-card active" data-schedule="Bi-Weekly" role="radio" aria-checked="true">
+                <div class="schedule-top">
+                  <strong>Bi-Weekly</strong>
+                  <span class="schedule-tag">Balanced</span>
+                </div>
+                <span class="desc">A reliable every-two-weeks routine to keep your home clean and manageable.</span>
+              </button>
+
+              <button type="button" class="schedule-card" data-schedule="Monthly" role="radio" aria-checked="false">
+                <div class="schedule-top">
+                  <strong>Monthly</strong>
+                  <span class="schedule-tag">Flexible</span>
+                </div>
+                <span class="desc">A thorough once-a-month refresh for homes that stay tidy between visits.</span>
+              </button>
+
+              <button type="button" class="schedule-card" data-schedule="One-Time" role="radio" aria-checked="false">
+                <div class="schedule-top">
+                  <strong>One-Time</strong>
+                  <span class="schedule-tag">As Needed</span>
+                </div>
+                <span class="desc">Great for deep cleans, move-in/outs, post-construction cleanup, or special events.</span>
+              </button>
+            </div>
+
+            <p class="schedule-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span id="selectedScheduleHint">Selected for quote form: <strong>Bi-Weekly</strong></span>
+            </p>
+          </div>
+
+          <aside class="summary-card">
+            <div class="card-eyebrow">About Me</div>
+            <h3>You've Got It Maid LLC</h3>
+            <p class="summary-copy">
+              Independently-owned and established in 2018, You've Got It Maid LLC is Central Wisconsin's trusted, fully insured cleaning company with 20+ years of expertise. Every home and business receives reliable care, flexible appointments, and a 100% satisfaction guarantee.
+            </p>
+
+            <ul class="fact-list">
+              <li><span>Established</span><strong>2018</strong></li>
+              <li><span>Experience</span><strong>20+ Years</strong></li>
+              <li><span>Ownership</span><strong>Independently-Owned LLC</strong></li>
+              <li><span>Coverage</span><strong>Fully Insured</strong></li>
+              <li><span>Guarantee</span><strong>100% Satisfaction</strong></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary btn-block">Contact for a Free Quote &rarr;</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. SERVICE AREA
+         =================================================================== -->
+    <section class="section" id="service-area">
+      <div class="container">
+        <div class="step-header">
+          <h2 class="step-title">03. Serving Central Wisconsin</h2>
+          <p class="step-sub">Local residential and commercial cleaning across the greater Wausau area.</p>
+        </div>
+
+        <div class="area-card">
+          <div class="area-lead">
+            <h3>Homes &amp; businesses in seven local communities</h3>
+            <p>
+              Whether you need recurring house cleaning, a deep-clean reset, move-in/out turnover, post-construction cleanup, or commercial janitorial care, You've Got It Maid LLC serves neighborhoods and businesses throughout these Central Wisconsin communities.
+            </p>
+          </div>
+
+          <div class="city-grid" id="cityGrid">
+            <!-- Populated from SITE_DATA.serviceAreas -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. CLIENT REVIEWS
+         =================================================================== -->
+    <section class="section section-tinted" id="reviews">
+      <div class="container">
+        <div class="step-header">
+          <h2 class="step-title">04. Client reviews</h2>
+          <p class="step-sub">Trusted by homeowners and businesses throughout Central Wisconsin.</p>
+        </div>
+
+        <div id="reviewsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. CONTACT FOR A FREE QUOTE
+         =================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="step-header">
+          <h2 class="step-title">05. Contact for a free quote</h2>
+          <p class="step-sub">Reach out directly by phone, text, or email for a fast online estimate.</p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-intro">
+            <h3>Let's get your space spotless.</h3>
+            <p>
+              Share your location, the type of cleaning you're looking for, and your preferred schedule. You'll receive a direct, no-obligation response tailored to your home or business.
+            </p>
+
+            <div class="contact-methods">
+              <a class="contact-link" href="tel:+17152973004" data-bind-href="tel">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </span>
+                <span>
+                  <small>Call or Text</small>
+                  <strong data-bind="phone">(715) 297-3004</strong>
+                </span>
+              </a>
+
+              <a class="contact-link" href="mailto:julieturzinski@icloud.com" data-bind-href="mailto">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                </span>
+                <span>
+                  <small>Email</small>
+                  <strong data-bind="email">julieturzinski@icloud.com</strong>
+                </span>
+              </a>
+            </div>
+
+            <div class="promise-box">
+              <strong>100% Satisfaction Guarantee.</strong> Independently-owned, fully insured, and backed by 20+ years of experience serving Wausau, Weston, Schofield, Rothschild, Mosinee, Edgar &amp; Hatley, WI.
+            </div>
+          </div>
+
+          <form class="form-grid" id="quoteForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="fName">Your Name</label>
+                <input id="fName" type="text" placeholder="Full name" required />
+              </div>
+              <div class="field">
+                <label for="fTown">City / Village</label>
+                <select id="fTown">
+                  <option value="Wausau, WI">Wausau, WI</option>
+                  <option value="Weston, WI">Weston, WI</option>
+                  <option value="Schofield, WI">Schofield, WI</option>
+                  <option value="Rothschild, WI">Rothschild, WI</option>
+                  <option value="Mosinee, WI">Mosinee, WI</option>
+                  <option value="Edgar, WI">Edgar, WI</option>
+                  <option value="Hatley, WI">Hatley, WI</option>
+                  <option value="Nearby Central WI">Nearby Central WI</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="fService">Service Needed</label>
+                <select id="fService">
+                  <option value="House Cleaning">House Cleaning</option>
+                  <option value="Deep-Clean Service">Deep-Clean Service</option>
+                  <option value="Move-In / Move-Out Cleaning">Move-In / Move-Out Cleaning</option>
+                  <option value="Post-Construction Cleaning">Post-Construction Cleaning</option>
+                  <option value="Commercial Janitorial Service">Commercial Janitorial Service</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fSchedule">Preferred Schedule</label>
+                <select id="fSchedule">
+                  <option value="Weekly">Weekly</option>
+                  <option value="Bi-Weekly" selected>Bi-Weekly</option>
+                  <option value="Monthly">Monthly</option>
+                  <option value="One-Time">One-Time</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fDetails">Tell Us About Your Space</label>
+              <textarea id="fDetails" placeholder="Approximate size, bedrooms/bathrooms (or office details), pets, and preferred timing..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">Send via Text &rarr;</button>
+              <button type="button" class="btn btn-secondary btn-lg" id="emailSubmitBtn">Send via Email</button>
+            </div>
+
+            <div class="form-helper-row">
+              <span>Opens your Messages or Email app pre-filled.</span>
+              <button type="button" class="copy-inline-btn" id="copyDetailsBtn">Copy message instead</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> <span data-bind="businessName">You've Got It Maid LLC</span> &middot; Est. 2018 &middot; Fully Insured &middot; Central Wisconsin</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#top">Home</a>
+        <a href="#services">Services Offered</a>
+        <a href="#reviews">Client Reviews</a>
+        <a href="#contact">Contact Me</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       SITE_DATA — Update contact details, links, or client reviews here
+       before uploading to GitHub Pages. No build step or backend needed.
+       ===================================================================== */
+    const SITE_DATA = {
+      businessName: "You've Got It Maid LLC",
+      phone: "(715) 297-3004",
+      phoneDigits: "17152973004",
+      email: "julieturzinski@icloud.com",
+      yelpUrl: "",       // Optional: paste full Yelp business profile URL
+      facebookUrl: "",   // Optional: paste full Facebook page URL
+      serviceAreas: [
+        "Wausau, WI",
+        "Weston, WI",
+        "Schofield, WI",
+        "Rothschild, WI",
+        "Mosinee, WI",
+        "Edgar, WI",
+        "Hatley, WI"
+      ],
+      /* Add verified reviews from your Client Reviews page or Yelp below.
+         Example:
+         { name: "Client Name, Wausau", stars: 5, text: "Exact quote from client." }
+      */
+      reviews: []
+    };
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function hydrateSite() {
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      document.querySelectorAll('[data-bind="businessName"]').forEach(el => {
+        el.textContent = SITE_DATA.businessName;
+      });
+      document.querySelectorAll('[data-bind="phone"]').forEach(el => {
+        el.textContent = SITE_DATA.phone;
+      });
+      document.querySelectorAll('[data-bind="email"]').forEach(el => {
+        el.textContent = SITE_DATA.email;
+      });
+
+      const digits = (SITE_DATA.phone || "").replace(/\D/g, "") || SITE_DATA.phoneDigits;
+      const smsPhone = digits.length === 10 ? "1" + digits : digits;
+      document.querySelectorAll('[data-bind-href="tel"]').forEach(el => {
+        el.setAttribute("href", "tel:+" + smsPhone);
+      });
+      document.querySelectorAll('[data-bind-href="mailto"]').forEach(el => {
+        el.setAttribute("href", "mailto:" + SITE_DATA.email);
+      });
+
+      // Service area cities
+      const cityGrid = document.getElementById("cityGrid");
+      cityGrid.innerHTML = SITE_DATA.serviceAreas.map(city => `
+        <div class="city-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>${escapeHtml(city)}</span>
+        </div>
+      `).join("");
+
+      // Client reviews (renders grid once verified reviews are added)
+      const reviewsContainer = document.getElementById("reviewsContainer");
+      if (Array.isArray(SITE_DATA.reviews) && SITE_DATA.reviews.length > 0) {
+        reviewsContainer.innerHTML = `<div class="reviews-grid">${
+          SITE_DATA.reviews.map(r => `
+            <article class="review-card">
+              <div class="review-stars" aria-label="${Number(r.stars) || 5} out of 5 stars">${"★".repeat(Math.min(5, Math.max(1, Number(r.stars) || 5)))}</div>
+              <p class="review-quote">&ldquo;${escapeHtml(r.text)}&rdquo;</p>
+              <div class="review-author">${escapeHtml(r.name)}</div>
+            </article>
+          `).join("")
+        }</div>`;
+      } else {
+        const externalLinks = [];
+        if (SITE_DATA.yelpUrl) {
+          externalLinks.push(`<a href="${escapeHtml(SITE_DATA.yelpUrl)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Read Yelp Reviews</a>`);
+        }
+        if (SITE_DATA.facebookUrl) {
+          externalLinks.push(`<a href="${escapeHtml(SITE_DATA.facebookUrl)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Visit Facebook</a>`);
+        }
+        reviewsContainer.innerHTML = `
+          <div class="reviews-spotlight">
+            <div>
+              <h3>Built on trust, reliability, and repeat clients</h3>
+              <p>
+                Since 2018, homes and businesses across Wausau, Weston, Schofield, Rothschild, Mosinee, Edgar, and Hatley have relied on You've Got It Maid LLC for consistent, fully insured cleaning backed by 20+ years of expertise and a 100% satisfaction guarantee.
+              </p>
+            </div>
+            <div class="reviews-actions">
+              ${externalLinks.join("")}
+              <a href="#contact" class="btn btn-primary btn-sm">Ask for References</a>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // Schedule cards sync with contact form dropdown
+    const scheduleSelect = document.getElementById("fSchedule");
+    const scheduleHint = document.getElementById("selectedScheduleHint");
+
+    function setActiveSchedule(value) {
+      document.querySelectorAll(".schedule-card").forEach(card => {
+        const active = card.dataset.schedule === value;
+        card.classList.toggle("active", active);
+        card.setAttribute("aria-checked", String(active));
+      });
+      scheduleSelect.value = value;
+      scheduleHint.innerHTML = `Selected for quote form: <strong>${escapeHtml(value)}</strong>`;
+    }
+
+    document.querySelectorAll(".schedule-card").forEach(card => {
+      card.addEventListener("click", () => setActiveSchedule(card.dataset.schedule));
+    });
+    scheduleSelect.addEventListener("change", () => setActiveSchedule(scheduleSelect.value));
+
+    // Zero-backend inquiry handoff (SMS / Email / Clipboard)
+    function buildMessage() {
+      const name = document.getElementById("fName").value.trim() || "Prospective Client";
+      const town = document.getElementById("fTown").value;
+      const service = document.getElementById("fService").value;
+      const schedule = document.getElementById("fSchedule").value;
+      const details = document.getElementById("fDetails").value.trim();
+
+      return [
+        `Hi! My name is ${name} in ${town}.`,
+        `Service: ${service}`,
+        `Preferred Schedule: ${schedule}`,
+        details ? `Details: ${details}` : null,
+        `I'd love to request a free cleaning quote.`
+      ].filter(Boolean).join("\n");
+    }
+
+    document.getElementById("quoteForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const digits = (SITE_DATA.phone || "").replace(/\D/g, "") || SITE_DATA.phoneDigits;
+      const smsDigits = digits.length === 10 ? "1" + digits : digits;
+      window.location.href = `sms:+${smsDigits}?&body=${encodeURIComponent(buildMessage())}`;
+    });
+
+    document.getElementById("emailSubmitBtn").addEventListener("click", () => {
+      const msg = buildMessage();
+      window.location.href = `mailto:${SITE_DATA.email}?subject=${encodeURIComponent("Free Quote Request — You've Got It Maid LLC")}&body=${encodeURIComponent(msg)}`;
+    });
+
+    document.getElementById("copyDetailsBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(buildMessage());
+        showToast("Quote message copied to clipboard");
+      } catch (err) {
+        showToast("Copy unavailable — please use Text or Email");
+      }
+    });
+
+    // Mobile drawer
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+    mobileMenuBtn.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+    mobileDrawer.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    hydrateSite();
+  </script>
+</body>
+</html>
